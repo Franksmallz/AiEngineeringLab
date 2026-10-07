@@ -10,6 +10,8 @@ from peft import PeftModel
 
 
 from inference_benchmark import (
+import utils.transport
+import utils.session
     BenchmarkResult,
     load_eval_cases,
     print_metrics,
